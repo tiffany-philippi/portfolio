@@ -1,16 +1,30 @@
 /*
- * Design tokens. Each variable generates Tailwind utilities:
- * --color-primary -> text-primary, --spacing-section -> py-section, etc.
+ * Design tokens (from Figma). Each variable generates Tailwind utilities:
+ * --color-primary-900 -> text-primary-900, --radius-card -> rounded-card, etc.
  */
-
 @theme {
   /* Colors */
-  --color-primary: #3c3489; /* headings, highlights */
-  --color-hero: #d9c8ee; /* hero background */
-  --color-background: #ffffff; /* page background */
-  --color-foreground: #1f1d2b; /* body text */
-  --color-muted: #6b6880; /* secondary text */
-  --color-border: #e6e1f0; /* borders, dividers */
+  --color-primary-900: #392f71; /* headings */
+  --color-primary-700: #563f8f; /* card titles */
+  --color-primary-500: #6e5490; /* primary button */
+  --color-primary-200: #d7c5ed; /* hero top, borders */
+  --color-primary-100: #e7ddf4;
+  --color-primary-50: #f8f4fe; /* section background */
+
+  --color-text: #535050; /* body text */
+  --color-text-muted: #6b6b6b; /* tags, secondary text */
+
+  --color-success: #72f037; /* status: live */
+  --color-warning: #f09a37; /* status: in design */
+
+  /* Radius */
+  --radius-button: 8px;
+  --radius-card: 24px;
+  --radius-card-image: 32px;
+
+  /* Shadows */
+  --shadow-card: 0 8px 24px -8px
+    color-mix(in srgb, var(--color-primary-900) 14%, transparent);
 
   /* Spacing */
   --spacing-section: 7rem; /* vertical space between sections */

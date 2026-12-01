@@ -53,7 +53,9 @@ src/
 │   └── studio/          # Sanity Studio at /studio
 ├── components/
 │   ├── layout/          # Header, Footer
-│   └── sections/        # Hero, Tools, SelectedWork, About, Experience, Contact
+│   ├── sections/        # Hero, Tools, SelectedWork, About, Experience, Contact
+│   └── ui/              # Button, Tag, StatusBadge, SectionTitle
+├── lib/                 # helpers (cn)
 ├── sanity/
 │   ├── schemaTypes/     # CMS schemas (e.g. project)
 │   └── lib/             # client and queries (getProjects)
