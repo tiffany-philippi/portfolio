@@ -8,7 +8,7 @@ export type SanityImage = {
   alt?: string;
 };
 
-// Formato de um projeto como ele chega da consulta GROQ em queries.ts
+// Shape returned by PROJECTS_QUERY
 export type Project = {
   _id: string;
   title: string;

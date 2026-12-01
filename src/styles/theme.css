@@ -1,35 +1,26 @@
 /*
- * TOKENS DE DESIGN — o lugar central para ajustar cores, fontes e espaçamentos.
- *
- * No Tailwind v4 não existe mais tailwind.config.js: os tokens são variáveis CSS
- * dentro de @theme. Cada variável vira automaticamente classes utilitárias:
- *   --color-primary      -> text-primary, bg-primary, border-primary...
- *   --font-mono          -> font-mono
- *   --spacing-section    -> py-section, mt-section, gap-section...
- *   --container-content  -> max-w-content
+ * Design tokens. Each variable generates Tailwind utilities:
+ * --color-primary -> text-primary, --spacing-section -> py-section, etc.
  */
 
 @theme {
-  /* ---------- Cores ---------- */
-  --color-primary: #3c3489; /* títulos e destaques */
-  --color-hero: #d9c8ee; /* fundo do hero */
-  --color-background: #ffffff; /* fundo geral da página */
-  --color-foreground: #1f1d2b; /* texto corrido */
-  --color-muted: #6b6880; /* textos secundários */
-  --color-border: #e6e1f0; /* bordas e divisores */
+  /* Colors */
+  --color-primary: #3c3489; /* headings, highlights */
+  --color-hero: #d9c8ee; /* hero background */
+  --color-background: #ffffff; /* page background */
+  --color-foreground: #1f1d2b; /* body text */
+  --color-muted: #6b6880; /* secondary text */
+  --color-border: #e6e1f0; /* borders, dividers */
 
-  /* ---------- Espaçamentos ---------- */
-  --spacing-section: 7rem; /* respiro vertical entre seções (py-section) */
-  --spacing-gutter: 1.5rem; /* margem lateral do conteúdo (px-gutter) */
+  /* Spacing */
+  --spacing-section: 7rem; /* vertical space between sections */
+  --spacing-gutter: 1.5rem; /* horizontal page padding */
 
-  /* ---------- Larguras ---------- */
-  --container-content: 72rem; /* largura máxima do conteúdo (max-w-content) */
+  /* Widths */
+  --container-content: 72rem;
 }
 
-/*
- * Fontes: "inline" faz o Tailwind usar a referência var(...) diretamente,
- * já que as variáveis --font-*-family são criadas pelo next/font no <html>.
- */
+/* inline: font variables are set by next/font at runtime (src/styles/fonts.ts) */
 @theme inline {
   --font-sans: var(--font-sans-family), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-family), ui-monospace, monospace;

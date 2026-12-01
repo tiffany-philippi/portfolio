@@ -1,13 +1,8 @@
-/**
- * Rota do Sanity Studio embutido.
- *
- * [[...tool]] é uma rota "catch-all opcional": atende /studio e qualquer
- * subcaminho (/studio/structure/project, etc.), que o Studio usa para navegar.
- */
+// Optional catch-all: serves /studio and all its sub-routes
 import { NextStudio } from "next-sanity/studio";
 import config from "../../../../sanity.config";
 
-// metadata e viewport recomendados pelo next-sanity (ex.: noindex pro Google não indexar o Studio)
+// Includes noindex so search engines skip the Studio
 export { metadata, viewport } from "next-sanity/studio";
 
 export default function StudioPage() {

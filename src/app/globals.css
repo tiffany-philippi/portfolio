@@ -3,11 +3,9 @@
 
 @layer base {
   html {
-    /* rolagem suave ao clicar nos links de âncora do menu */
     scroll-behavior: smooth;
   }
 
-  /* respeita quem pediu menos animação no sistema */
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;

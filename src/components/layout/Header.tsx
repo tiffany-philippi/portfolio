@@ -8,7 +8,7 @@ export function Header() {
   return (
     <header className="mx-auto flex max-w-content items-center justify-between px-gutter py-6">
       <a href="#" className="font-mono text-primary">
-        {/* TODO: seu nome/logo */}
+        {/* TODO: name/logo */}
         Portfolio
       </a>
 

@@ -1,9 +1,5 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 
-/**
- * Schema "project": define os campos que aparecem no Studio
- * e o formato dos dados que você recebe na consulta.
- */
 export const projectType = defineType({
   name: "project",
   title: "Project",
@@ -19,7 +15,7 @@ export const projectType = defineType({
       name: "slug",
       title: "Slug",
       type: "slug",
-      description: "Usado na URL do case study. Clique em Generate.",
+      description: "Used in the case study URL. Click Generate.",
       options: { source: "title", maxLength: 96 },
       validation: (rule) => rule.required(),
     }),
@@ -62,7 +58,7 @@ export const projectType = defineType({
           name: "alt",
           title: "Alternative text",
           type: "string",
-          description: "Descreva a imagem para leitores de tela.",
+          description: "Describe the image for screen readers.",
         }),
       ],
     }),
@@ -80,7 +76,7 @@ export const projectType = defineType({
       name: "caseStudy",
       title: "Case study",
       type: "array",
-      // "block" é o rich text do Sanity (Portable Text); "image" permite imagens no meio do texto
+      // Portable Text (rich text) with inline images
       of: [
         defineArrayMember({ type: "block" }),
         defineArrayMember({
@@ -94,7 +90,7 @@ export const projectType = defineType({
       name: "order",
       title: "Order",
       type: "number",
-      description: "Menor número aparece primeiro.",
+      description: "Lower numbers appear first.",
     }),
   ],
   orderings: [

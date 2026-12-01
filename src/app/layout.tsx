@@ -7,8 +7,7 @@ export const metadata: Metadata = {
   description: "Personal portfolio",
 };
 
-// Root layout: envolve TODAS as páginas (inclusive o /studio).
-// Por isso aqui só ficam <html>, <body> e as fontes; Header e Footer ficam na home.
+// Also wraps /studio, so Header and Footer live in the home page.
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
