@@ -1,25 +1,15 @@
-/**
- * Fontes do site, carregadas com next/font.
- *
- * O next/font baixa as fontes no build e serve do seu próprio domínio
- * (sem requisição ao Google no navegador e sem "pulo" de layout).
- *
- * PROVISÓRIO: Inter e JetBrains Mono são placeholders.
- * Para trocar, mude o import e a chamada abaixo (ex.: `import { Manrope } from "next/font/google"`).
- * Os nomes das variáveis CSS (--font-sans-family / --font-mono-family) devem continuar iguais,
- * porque o src/styles/theme.css depende deles.
- */
-import { Inter, JetBrains_Mono } from "next/font/google";
+// Keep the CSS variable names: src/styles/theme.css depends on them.
+import { Inclusive_Sans, Inconsolata } from "next/font/google";
 
-// Sans: títulos e texto corrido
-export const fontSans = Inter({
+// Headings and body text
+export const fontSans = Inclusive_Sans({
   subsets: ["latin"],
   variable: "--font-sans-family",
   display: "swap",
 });
 
-// Mono: detalhes (menu, botões, subtítulos)
-export const fontMono = JetBrains_Mono({
+// Nav, buttons, subtitles, labels
+export const fontMono = Inconsolata({
   subsets: ["latin"],
   variable: "--font-mono-family",
   display: "swap",

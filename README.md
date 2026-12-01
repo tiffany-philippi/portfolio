@@ -1,61 +1,63 @@
 # Portfolio
 
-Site de portfólio pessoal.
+Personal portfolio website.
 
 ## Stack
 
 - [Next.js](https://nextjs.org) 16 (App Router) + TypeScript
-- [Tailwind CSS](https://tailwindcss.com) v4: os tokens de design ficam em `src/styles/theme.css`
-- [Sanity](https://www.sanity.io) como CMS headless, com o Studio embutido em `/studio`
+- [Tailwind CSS](https://tailwindcss.com) v4: design tokens live in `src/styles/theme.css`
+- [Sanity](https://www.sanity.io) as a headless CMS, with the Studio embedded at `/studio`
 - ESLint
 
-## Rodando localmente
+## Running locally
 
-Pré-requisito: Node.js 20.9 ou mais novo.
+Requires Node.js 20.9 or newer.
 
 ```bash
-# 1. Instalar as dependências
+# 1. Install dependencies
 npm install
 
-# 2. Criar o arquivo de variáveis e preencher com os dados do Sanity
+# 2. Create the env file and fill in your Sanity values
 cp .env.example .env.local
 
-# 3. Subir o servidor de desenvolvimento
+# 3. Start the dev server
 npm run dev
 ```
 
 - Site: http://localhost:3000
 - Sanity Studio: http://localhost:3000/studio
 
-### Variáveis de ambiente
+### Environment variables
 
-| Variável                         | Descrição                                      |
-| -------------------------------- | ---------------------------------------------- |
-| `NEXT_PUBLIC_SANITY_PROJECT_ID`  | ID do projeto no Sanity (sanity.io/manage)     |
-| `NEXT_PUBLIC_SANITY_DATASET`     | Nome do dataset, normalmente `production`      |
-| `NEXT_PUBLIC_SANITY_API_VERSION` | Versão da API em formato de data (opcional)    |
+| Variable                         | Description                                 |
+| -------------------------------- | ------------------------------------------- |
+| `NEXT_PUBLIC_SANITY_PROJECT_ID`  | Sanity project ID (sanity.io/manage)        |
+| `NEXT_PUBLIC_SANITY_DATASET`     | Dataset name, usually `production`          |
+| `NEXT_PUBLIC_SANITY_API_VERSION` | API version as a date (optional)            |
 
 ## Scripts
 
-| Comando         | O que faz                              |
-| --------------- | -------------------------------------- |
-| `npm run dev`   | Servidor de desenvolvimento            |
-| `npm run build` | Build de produção                      |
-| `npm run start` | Roda o build de produção               |
-| `npm run lint`  | Verifica o código com o ESLint         |
+| Command         | Description                  |
+| --------------- | ---------------------------- |
+| `npm run dev`   | Development server           |
+| `npm run build` | Production build             |
+| `npm run start` | Run the production build     |
+| `npm run lint`  | Lint the code with ESLint    |
 
-## Estrutura
+## Structure
 
 ```
 src/
-├── app/                 # rotas (App Router)
+├── app/                 # routes (App Router)
 │   ├── page.tsx         # home
-│   └── studio/          # Sanity Studio em /studio
+│   └── studio/          # Sanity Studio at /studio
 ├── components/
 │   ├── layout/          # Header, Footer
-│   └── sections/        # Hero, Tools, SelectedWork, About, Experience, Contact
+│   ├── sections/        # Hero, Tools, SelectedWork, About, Experience, Contact
+│   └── ui/              # Button, Tag, StatusBadge, SectionTitle
+├── lib/                 # helpers (cn)
 ├── sanity/
-│   ├── schemaTypes/     # schemas do CMS (ex.: project)
-│   └── lib/             # client e consultas (getProjects)
-└── styles/              # tokens de design (theme.css) e fontes (fonts.ts)
+│   ├── schemaTypes/     # CMS schemas (e.g. project)
+│   └── lib/             # client and queries (getProjects)
+└── styles/              # design tokens (theme.css) and fonts (fonts.ts)
 ```

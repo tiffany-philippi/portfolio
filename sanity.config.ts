@@ -1,9 +1,6 @@
 "use client";
 
-/**
- * Configuração do Sanity Studio, montado na rota /studio
- * (veja src/app/studio/[[...tool]]/page.tsx).
- */
+// Studio is embedded at /studio (src/app/studio/[[...tool]]/page.tsx)
 import { visionTool } from "@sanity/vision";
 import { defineConfig } from "sanity";
 import { structureTool } from "sanity/structure";
@@ -16,7 +13,7 @@ export default defineConfig({
   dataset,
   schema,
   plugins: [
-    structureTool(), // a interface de edição de conteúdo
-    visionTool({ defaultApiVersion: apiVersion }), // aba para testar consultas GROQ
+    structureTool(),
+    visionTool({ defaultApiVersion: apiVersion }),
   ],
 });
