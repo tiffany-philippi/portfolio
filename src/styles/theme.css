@@ -1,0 +1,36 @@
+/*
+ * TOKENS DE DESIGN — o lugar central para ajustar cores, fontes e espaçamentos.
+ *
+ * No Tailwind v4 não existe mais tailwind.config.js: os tokens são variáveis CSS
+ * dentro de @theme. Cada variável vira automaticamente classes utilitárias:
+ *   --color-primary      -> text-primary, bg-primary, border-primary...
+ *   --font-mono          -> font-mono
+ *   --spacing-section    -> py-section, mt-section, gap-section...
+ *   --container-content  -> max-w-content
+ */
+
+@theme {
+  /* ---------- Cores ---------- */
+  --color-primary: #3c3489; /* títulos e destaques */
+  --color-hero: #d9c8ee; /* fundo do hero */
+  --color-background: #ffffff; /* fundo geral da página */
+  --color-foreground: #1f1d2b; /* texto corrido */
+  --color-muted: #6b6880; /* textos secundários */
+  --color-border: #e6e1f0; /* bordas e divisores */
+
+  /* ---------- Espaçamentos ---------- */
+  --spacing-section: 7rem; /* respiro vertical entre seções (py-section) */
+  --spacing-gutter: 1.5rem; /* margem lateral do conteúdo (px-gutter) */
+
+  /* ---------- Larguras ---------- */
+  --container-content: 72rem; /* largura máxima do conteúdo (max-w-content) */
+}
+
+/*
+ * Fontes: "inline" faz o Tailwind usar a referência var(...) diretamente,
+ * já que as variáveis --font-*-family são criadas pelo next/font no <html>.
+ */
+@theme inline {
+  --font-sans: var(--font-sans-family), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-family), ui-monospace, monospace;
+}
