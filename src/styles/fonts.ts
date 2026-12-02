@@ -1,4 +1,3 @@
-// Keep the CSS variable names: src/styles/theme.css depends on them.
 import { Inclusive_Sans, Inconsolata } from "next/font/google";
 
 // Headings and body text
