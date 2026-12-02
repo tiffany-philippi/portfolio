@@ -1,7 +1,3 @@
-/*
- * Design tokens (from Figma). Each variable generates Tailwind utilities:
- * --color-primary-900 -> text-primary-900, --radius-card -> rounded-card, etc.
- */
 @theme {
   /* Colors */
   --color-primary-900: #392f71; /* headings */
@@ -34,7 +30,6 @@
   --container-content: 72rem;
 }
 
-/* inline: font variables are set by next/font at runtime (src/styles/fonts.ts) */
 @theme inline {
   --font-sans: var(--font-sans-family), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-family), ui-monospace, monospace;
