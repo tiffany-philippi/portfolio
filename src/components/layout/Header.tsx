@@ -12,7 +12,7 @@ export function Header() {
           TIFFANY PHILIPPI
         </a>
 
-        <nav aria-label="Main">
+        <nav aria-label="Main" className="hidden sm:block">
           <ul className="flex gap-6 font-mono md:gap-16">
             {navItems.map((item) => (
               <li key={item.href}>
