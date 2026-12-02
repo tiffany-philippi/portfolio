@@ -9,6 +9,9 @@ import { Footer } from "@/components/layout/Footer";
 export default function Home() {
   return (
     <>
+      <a href="#main" className="sr-only focus:not-sr-only ...">
+        Skip to content
+      </a>
       <Header />
 
       <main id="main">
