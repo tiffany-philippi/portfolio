@@ -15,6 +15,7 @@ export const PROJECTS_QUERY = defineQuery(`
     liveUrl,
     githubUrl,
     caseStudy,
+    reason,
     order
   }
 `);

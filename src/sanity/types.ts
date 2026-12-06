@@ -21,4 +21,5 @@ export type Project = {
   githubUrl?: string;
   caseStudy?: PortableTextBlock[];
   order?: number;
+  reason?: string;
 };
