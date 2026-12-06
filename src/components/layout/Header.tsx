@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const navItems = [
   { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
@@ -10,9 +8,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
-        <Link href="/" className="font-mono font-semibold tracking-wide text-primary-900">
+        <a href="#top" className="font-mono font-semibold tracking-wide text-primary-900">
           TIFFANY PHILIPPI
-        </Link>
+        </a>
 
         <nav aria-label="Main" className="hidden sm:block">
           <ul className="flex gap-6 font-mono md:gap-16">
