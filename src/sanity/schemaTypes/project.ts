@@ -92,6 +92,11 @@ export const projectType = defineType({
       type: "number",
       description: "Lower numbers appear first.",
     }),
+    defineField({
+      name: "reason",
+      title: "What I missed",
+      type: "text",
+    }),
   ],
   orderings: [
     {
