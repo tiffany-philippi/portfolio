@@ -16,20 +16,20 @@ export function About() {
         <div>
           <SectionTitle id="about-title">About me</SectionTitle>
           <div className="mt-6 max-w-prose space-y-4 text-text">
-            <p>I'm Tiffany, a frontend engineer from Brazil, living in New Jersey.</p>
+            <p>I&apos;m Tiffany, a frontend engineer from Brazil, living in New Jersey.</p>
             <p>
               I started coding in 2019 as an intern. I could build things that, until then,
               I had only been a user of, and it felt like magic from the very first second.
-              Years later, it still kind of does. Since then I've worked on B2B platforms,
+              Years later, it still kind of does. Since then I&apos;ve worked on B2B platforms,
               lab software and mobile apps, mostly with Angular and TypeScript.
             </p>
             <p>
               I like to design screens in Figma before I code them, because it helps me find
               problems early and keep things simple. Most of what I know I learned by building,
-              and that's how I'm learning React now.
+              and that&apos;s how I&apos;m learning React now.
             </p>
             <p>
-              Portuguese is my first language and I'm fluent in English. I studied Systems
+              Portuguese is my first language and I&apos;m fluent in English. I studied Systems
               Analysis and Development at SENAI in Florianópolis.
             </p>
           </div>
