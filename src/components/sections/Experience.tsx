@@ -5,8 +5,8 @@ import { SectionTitle } from "../ui/SectionTitle";
 import { jobs, type Job } from "@/data/jobs";
 import { useState } from "react";
 
-const WIDTH = 640;
-const MARGIN = { top: 8, right: 16, bottom: 28, left: 120 };
+const WIDTH = 1100;
+const MARGIN = { top: 8, right: 16, bottom: 28, left: 130 };
 const ROW_HEIGHT = 32;
 
 export function Experience({ data = jobs }: { data?: Job[] }) {
@@ -34,7 +34,7 @@ export function Experience({ data = jobs }: { data?: Job[] }) {
     <section id="experience" aria-labelledby="experience-title" className="py-section bg-primary-50">
       <div className="mx-auto max-w-content px-gutter">
         <SectionTitle id="experience-title">Where I&apos;ve been</SectionTitle>
-        <svg viewBox={`0 0 ${WIDTH} ${height}`} className="h-auto w-full">
+        <svg viewBox={`0 0 ${WIDTH} ${height}`} className="h-auto w-full hidden md:block mt-8">
           <g className="text-xs" fill="currentColor" opacity={0.6}>
             {years.map((year) => (
               <g key={year.getFullYear()} transform={`translate(${x(year)},0)`}>
@@ -80,7 +80,7 @@ export function Experience({ data = jobs }: { data?: Job[] }) {
                   y={y0 + barHeight / 2}
                   textAnchor="end"
                   dominantBaseline="middle"
-                  className={`text-xs ${isActive ? "fill-primary-700 font-semibold" : "fill-text"}`}
+                  className={`text-sm ${isActive ? "fill-primary-700 font-semibold" : "fill-text"}`}
                 >
                   {job.company}
                 </text>
@@ -107,6 +107,30 @@ export function Experience({ data = jobs }: { data?: Job[] }) {
           })}
         </svg>
 
+        <ul className="mt-8 space-y-2 md:hidden">
+          {[...sorted].reverse().map((job) => {
+            const isActive = job.id === activeView;
+            return (
+              <li key={job.id}>
+                <button
+                  type="button"
+                  aria-pressed={isActive}
+                  onClick={() => setActiveView(job.id)}
+                  className={`flex w-full items-center justify-between gap-4 rounded-xl border px-4 py-3 text-left transition-colors ${isActive
+                      ? "border-primary-200 bg-white text-primary-700"
+                      : "border-transparent text-text hover:bg-white/60"
+                    }`}
+                >
+                  <span className={isActive ? "font-semibold" : ""}>{job.company}</span>
+                  <span className="shrink-0 font-mono text-sm text-text-muted">
+                    {job.start.getFullYear()}–{job.end.getFullYear()}
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+
         <div aria-live="polite" className="mt-8 grid rounded-2xl border border-primary-100 p-6 md:p-8">
           {sorted.map((job) => (
             <div key={job.id}
@@ -121,7 +145,7 @@ export function Experience({ data = jobs }: { data?: Job[] }) {
               </ul>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {job.stack.map((tech) => (
-                  <li key={tech} className="rounded-full bg-primary-50 px-3 py-1 text-xs text-text-muted">
+                  <li key={tech} className="rounded-full bg-white px-3 py-1 text-xs text-text-muted">
                     {tech}
                   </li>
                 ))}

@@ -54,7 +54,7 @@ export async function SelectedWork() {
                         width={1206}
                         height={2136}
                         sizes="333px"
-                        className="h-auto max-h-120 w-auto rounded-2xl shadow-lg"
+                        className="h-auto w-auto rounded-2xl shadow-lg max-h-90 md:max-h-120"
                       />
                     </div>
                   )}
