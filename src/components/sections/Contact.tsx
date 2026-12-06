@@ -32,7 +32,7 @@ export function Contact() {
             <li>
               <a
                 href="mailto:tiffanyphilippi@hotmail.com"
-                className="underline-offset-4 hover:underline"
+                className="underline-offset-4 hover:underline whitespace-nowrap text-sm md:text-base"
               >
                 tiffanyphilippi@hotmail.com
               </a>

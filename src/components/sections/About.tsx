@@ -10,7 +10,7 @@ export function About() {
           alt="Tiffany smiling, wearing a light blue shirt"
           width={440}
           height={440}
-          className="aspect-square w-44 rounded-full object-cover md:w-full"
+          className="aspect-square w-44 rounded-full object-cover md:w-full mx-auto md:mx-0"
         />
 
         <div>

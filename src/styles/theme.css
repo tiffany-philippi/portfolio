@@ -34,3 +34,13 @@
   --font-sans: var(--font-sans-family), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-family), ui-monospace, monospace;
 }
+
+:root {
+  --spacing-section: 4rem;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --spacing-section: 7rem;
+  }
+}
